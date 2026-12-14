@@ -1,0 +1,6 @@
+{
+  "name": "ScamSense AI",
+  "description": "Think Before You Trust. Intelligent multimodal scam, phishing, document, URL, and QR code fraud detection assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
